@@ -1,0 +1,11 @@
+{
+  "name": "eyesea-hardhat-suite",
+  "version": "2.19.0",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "hardhat": "^2.19.0"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.0.0"
+  }
+}
